@@ -24,6 +24,7 @@ Zusätzlich bringe ich praktische Berufserfahrung aus **Qualitätssicherung und 
 
 | Projekt | Schwerpunkt | Tools |
 |---|---|---|
+| [Crypto Entry Intelligence](https://github.com/aminzamenali-maker/crypto-entry-intelligence) | End-to-End Datenpipeline, Datenqualität, Backtesting, Out-of-Sample-Validierung und Power BI | Python, SQL, SQLite, Power BI |
 | [Olist E-Commerce Performance Analysis](https://github.com/aminzamenali-maker/data-analytics-portfolio/tree/main/projects/02_olist_ecommerce_powerbi) | Management-Reporting, KPIs, Liefer- und Kundenanalyse | Power BI, Power Query, DAX |
 | [Wine Quality Classification](https://github.com/aminzamenali-maker/data-analytics-portfolio/tree/main/projects/01_wine_quality_knime_powerbi) | End-to-End Analyse, Klassifikation und Dashboard | KNIME, Power BI, Machine Learning |
 | [Credit Risk SQL Analysis](https://github.com/aminzamenali-maker/data-analytics-portfolio/tree/main/projects/03_credit_risk_sql_analysis) | Datenqualität und regelbasierte Risikologik | SQL, CASE WHEN, Views |
