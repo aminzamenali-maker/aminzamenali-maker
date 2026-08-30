@@ -1,23 +1,22 @@
 # Mohammad Amin Zamenali
 
-**Junior Data Analyst | Power BI | SQL | Python | Excel | KNIME | Machine Learning**
+**Junior Data Analyst | Power BI | SQL | Python | Business Intelligence**
 
-Ich befinde mich aktuell in einer Vollzeit-Weiterbildung zum Data Analyst und arbeite mit Tools wie Power BI, SQL, Python, Excel, KNIME und Machine Learning.
+Ich habe meine praxisorientierte Weiterbildung zum Data Analyst erfolgreich abgeschlossen und suche jetzt den Berufseinstieg im Bereich **Data Analytics, Business Intelligence und Reporting**.
 
-In meinen Projekten beschäftige ich mich mit Datenbereinigung, Datenanalyse, KPI-Auswertungen, Dashboards und verständlicher Ergebnispräsentation. Besonders wichtig ist mir, Daten nicht nur technisch zu bearbeiten, sondern daraus nachvollziehbare Erkenntnisse für Business-Entscheidungen abzuleiten.
+Mein Schwerpunkt liegt auf **Power BI, SQL und Python**. In meinen Projekten bereite ich Daten auf, analysiere Kennzahlen, entwickle nachvollziehbare Auswertungslogiken und erstelle Dashboards für verständliche Business-Entscheidungen.
 
-Durch meine praktische Erfahrung in Produktion und Qualitätssicherung bringe ich zusätzlich ein gutes Verständnis für strukturierte Arbeitsprozesse, Datenqualität und sorgfältige Dokumentation mit.
+Zusätzlich bringe ich praktische Berufserfahrung aus **Qualitätssicherung und Produktion** mit, einschließlich der Dokumentation und Bearbeitung qualitätsrelevanter Daten in **SAP / SAP QM**.
 
 ---
 
-## Schwerpunkte
+## Core Skills
 
-- **Power BI:** Dashboards, Power Query, KPI-Reporting, DAX-Grundlagen  
-- **SQL:** Datenabfragen, CASE WHEN, Aggregationen, Views, Datenqualität  
-- **Python:** Pandas, Datenbereinigung, EDA, Feature Engineering, Visualisierung  
-- **Excel:** Pivot-Tabellen, Power Query, KPI-Dashboards  
-- **KNIME:** Datenaufbereitung, Workflows, Machine-Learning-Grundlagen  
-- **Machine Learning:** Klassifikation, Modellbewertung, Random Forest, Decision Tree  
+- **Business Intelligence:** Power BI, Power Query, DAX-Grundlagen, Datenmodellierung, KPI-Reporting, Dashboarding
+- **SQL & Datenbanken:** SQL, MySQL, PostgreSQL, JOINs, GROUP BY, CASE WHEN, Aggregationen, Views
+- **Python & Analytics:** Python, Pandas, NumPy, Matplotlib, Datenbereinigung, EDA, Feature Engineering
+- **Machine Learning:** Scikit-Learn, Klassifikation, Random Forest, Decision Tree, Modellbewertung, Cross Validation
+- **Weitere Tools:** Excel, Pivot-Tabellen, KNIME, SAP / SAP QM
 
 ---
 
@@ -25,24 +24,26 @@ Durch meine praktische Erfahrung in Produktion und Qualitätssicherung bringe ic
 
 | Projekt | Schwerpunkt | Tools |
 |---|---|---|
-| Wine Quality Classification | Weinqualität klassifizieren und visualisieren | KNIME, Power BI, ML |
-| Olist E-Commerce Analysis | E-Commerce-KPIs und Management-Report | Power BI, Power Query, DAX |
-| Credit Risk Analysis | Risikogruppen mit SQL-Logik | SQL, CASE WHEN, Views |
-| Spotify 2023 EDA | Streaming-Daten analysieren | Python, Pandas, Matplotlib |
-| Sales Performance Dashboard | Sales-KPIs übersichtlich darstellen | Excel, Power Query, Pivot Tables |
+| [Olist E-Commerce Performance Analysis](https://github.com/aminzamenali-maker/data-analytics-portfolio/tree/main/projects/02_olist_ecommerce_powerbi) | Management-Reporting, KPIs, Liefer- und Kundenanalyse | Power BI, Power Query, DAX |
+| [Wine Quality Classification](https://github.com/aminzamenali-maker/data-analytics-portfolio/tree/main/projects/01_wine_quality_knime_powerbi) | End-to-End Analyse, Klassifikation und Dashboard | KNIME, Power BI, Machine Learning |
+| [Credit Risk SQL Analysis](https://github.com/aminzamenali-maker/data-analytics-portfolio/tree/main/projects/03_credit_risk_sql_analysis) | Datenqualität und regelbasierte Risikologik | SQL, CASE WHEN, Views |
+| [Spotify 2023 Python EDA](https://github.com/aminzamenali-maker/data-analytics-portfolio/tree/main/projects/04_spotify_2023_python_eda) | EDA, Feature Engineering und Korrelation | Python, Pandas, Matplotlib |
+| [Sales Performance Dashboard](https://github.com/aminzamenali-maker/data-analytics-portfolio/tree/main/projects/05_sales_dashboard_excel) | Sales-KPIs und interaktives Reporting | Excel, Power Query, Pivot-Tabellen |
+
+➡️ **[Zum vollständigen Data Analytics Portfolio](https://github.com/aminzamenali-maker/data-analytics-portfolio)**
 
 ---
 
-## Portfolio
+## Beruflicher Hintergrund
 
-Meine Projektstruktur und ausgewählte Data-Analytics-Projekte werden hier veröffentlicht:
+Vor meiner Data-Analytics-Weiterbildung war ich unter anderem in der industriellen Qualitätssicherung tätig. Dort gehörten die Prüfung und Erfassung qualitätsrelevanter Daten, Soll-Ist-Vergleiche, Abweichungsdokumentation sowie die Arbeit mit SAP / SAP QM zu meinen Aufgaben.
 
-[Data Analytics Portfolio](https://github.com/aminzamenali-maker/data-analytics-portfolio)
+Diese Erfahrung verbinde ich heute mit Datenanalyse, Reporting und Business Intelligence.
 
 ---
 
 ## Kontakt
 
-- Standort: Chemnitz, Deutschland  
-- LinkedIn: [mohammad-amin-zamenali](https://www.linkedin.com/in/mohammad-amin-zamenali/)
-- E-Mail: amin.zamenali@gmail.com
+- **Standort:** Chemnitz, Deutschland
+- **LinkedIn:** [linkedin.com/in/mohammad-amin-zamenali](https://www.linkedin.com/in/mohammad-amin-zamenali/)
+- **E-Mail:** amin.zamenali@gmail.com
